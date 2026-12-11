@@ -336,6 +336,11 @@
       "statusCode": 302
     },
     {
+      "route": "/catalog/VesoxxUAEPIL",
+      "redirect": "https://medicinagroup-my.sharepoint.com/:b:/g/personal/graphics_pharmalink_ae/IQCWiNp9h8BHT4l2JtbkDEtpAf_W7cVg1Gw-40t8_cIvHEU?e=FQejS4",
+      "statusCode": 302
+    },
+    {
       "route": "/catalog/Daceptoncartridge",
       "redirect": "https://medicinagroup-my.sharepoint.com/:b:/g/personal/graphics_pharmalink_ae/IQAnxt-1rgObSJS2h80qjqCcAWrmOHAK0FCgWX254_K_jng?e=4wnu0g",
       "statusCode": 302
