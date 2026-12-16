@@ -395,6 +395,11 @@
       "redirect": "https://medicinagroup-my.sharepoint.com/:b:/g/personal/graphics_pharmalink_ae/IQDBncr-FsorQKD403TPkEQCAYjfAKzJKlOdjYz42FRWyjY?e=AaujGo",
       "statusCode": 302
     },
+    {
+      "route": "/catalog/Leaflet-Milrinone",
+      "redirect": "https://medicinagroup-my.sharepoint.com/:b:/g/personal/graphics_pharmalink_ae/IQBbjIJrWE0MSqCnRxPwqIaGAfn3wmpVe8OlIBPuPyfmIZ0?e=MG5OAX",
+      "statusCode": 302
+    },
       {
       "route": "/catalog/CejemlyProductinformation",
       "redirect": "https://medicinagroup-my.sharepoint.com/:b:/g/personal/graphics_pharmalink_ae/IQAJ36w6mpJCTqhhqWwxjsivAQ9bnusoRzPs8TeeE0hHXo4?e=XN6cEM",
